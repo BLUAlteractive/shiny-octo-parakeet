@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAIN CHARACTER — Everybody deserves merch.</title>
+<meta name="description" content="Upload one photo. We turn you into a limited-edition collectible drop — trading cards, action-figure packaging, posters, and a 1-of-1 keepsake box.">
+<meta property="og:title" content="MAIN CHARACTER">
+<meta property="og:description" content="What would your merch look like if YOU were famous?">
+<meta name="theme-color" content="#0a0710">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="wordmark" href="#top">MAIN<span>CHARACTER</span></a>
+  <a class="nav-cta" href="#studio">Make yours</a>
+</header>
+
+<main id="top">
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Limited edition &middot; 1 of 1 &middot; Made to order</p>
+      <h1>Everybody<br>deserves<br><em>merch.</em></h1>
+      <p class="lede">
+        Send us one photo. We turn you &mdash; or your dad, your team, your dog, your
+        wedding &mdash; into a limited-edition collectible drop.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#studio">Who are we making famous?</a>
+        <a class="btn btn-ghost" href="#tiers">See the drops</a>
+      </div>
+      <p class="hero-note">Free preview. No account. Your photo never leaves your device.</p>
+    </div>
+    <div class="hero-glow" aria-hidden="true"></div>
+  </section>
+
+  <!-- ══════════════ STUDIO ══════════════ -->
+  <section class="studio" id="studio">
+    <div class="section-head">
+      <h2>Who are we making famous?</h2>
+      <p>Three steps. You get a real card back before you spend a dollar.</p>
+    </div>
+
+    <div class="studio-grid">
+
+      <div class="studio-controls">
+
+        <fieldset class="step">
+          <legend><span class="step-n">1</span> Drop a photo</legend>
+          <label class="dropzone" id="dropzone" for="photo">
+            <input type="file" id="photo" accept="image/*" hidden>
+            <span class="dropzone-icon" aria-hidden="true">📸</span>
+            <span class="dropzone-text">Click or drag a photo in</span>
+            <span class="dropzone-sub">Face front and centre works best</span>
+          </label>
+          <p class="privacy">Processed entirely in your browser. Nothing is uploaded.</p>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="step-n">2</span> Choose your universe</legend>
+          <div class="universes" id="universes" role="radiogroup" aria-label="Universe"></div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="step-n">3</span> Name the legend</legend>
+          <div class="fields">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" id="hero-name" maxlength="18" placeholder="BOBBY" autocomplete="off">
+            </label>
+            <label class="field">
+              <span>Edition title</span>
+              <input type="text" id="hero-title" maxlength="26" placeholder="GRILLMASTER EDITION" autocomplete="off">
+            </label>
+            <label class="field field-wide">
+              <span>Signature move</span>
+              <input type="text" id="hero-power" maxlength="40" placeholder="Never once used a meat thermometer" autocomplete="off">
+            </label>
+          </div>
+        </fieldset>
+
+      </div>
+
+      <div class="studio-preview">
+        <div class="card-stage">
+          <canvas id="card" width="750" height="1050" aria-label="Your collectible card preview"></canvas>
+        </div>
+        <div class="preview-actions">
+          <button class="btn btn-primary" id="download">Download the card</button>
+          <a class="btn btn-ghost" href="#waitlist">Print it for real &rarr;</a>
+        </div>
+        <p class="preview-note">Post it. Tag it. If people ask where you got it, that&rsquo;s the whole business model.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════ HOW ══════════════ -->
+  <section class="how">
+    <div class="section-head">
+      <h2>How a drop happens</h2>
+    </div>
+    <ol class="how-steps">
+      <li>
+        <span class="how-n">01</span>
+        <h3>You send one photo</h3>
+        <p>Plus the details that make it funny: the nickname, the catchphrase, the thing they&rsquo;re insufferable about.</p>
+      </li>
+      <li>
+        <span class="how-n">02</span>
+        <h3>We build the character</h3>
+        <p>Art direction, packaging, and a full identity &mdash; card, poster, figure, plaque. You approve before anything is cut or printed.</p>
+      </li>
+      <li>
+        <span class="how-n">03</span>
+        <h3>We manufacture the drop</h3>
+        <p>3D printed, UV printed, laser engraved, boxed and numbered in-house. Filmed start to finish, because the making <em>is</em> the marketing.</p>
+      </li>
+      <li>
+        <span class="how-n">04</span>
+        <h3>They open it on camera</h3>
+        <p>Every piece carries <strong>1 OF 1</strong> and a QR code. Whoever scans it becomes the next drop.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ══════════════ TIERS ══════════════ -->
+  <section class="tiers" id="tiers">
+    <div class="section-head">
+      <h2>The drops</h2>
+      <p>Start digital. Escalate until someone cries at a birthday party.</p>
+    </div>
+
+    <div class="tier-grid">
+
+      <article class="tier">
+        <h3>Digital Drop</h3>
+        <p class="price">$39</p>
+        <ul>
+          <li>Action-figure packaging art</li>
+          <li>Trading card</li>
+          <li>Tour-style poster</li>
+          <li>Social profile set</li>
+        </ul>
+        <p class="tier-foot">Delivered in 48 hours. Print it yourself or don&rsquo;t.</p>
+      </article>
+
+      <article class="tier tier-hero">
+        <p class="tier-flag">The hero product</p>
+        <h3>Main Character Box</h3>
+        <p class="price">$149</p>
+        <ul>
+          <li>Custom numbered collector box</li>
+          <li>3D printed relief collectible</li>
+          <li>UV printed artwork panel</li>
+          <li>Engraved plaque</li>
+          <li>Trading cards + sticker sheet</li>
+          <li>QR/NFC to an AI-made trailer</li>
+        </ul>
+        <p class="tier-foot">This is the one that gets filmed.</p>
+      </article>
+
+      <article class="tier">
+        <h3>Collector Drop</h3>
+        <p class="price">$89</p>
+        <ul>
+          <li>Printed trading card</li>
+          <li>Poster</li>
+          <li>Sticker pack</li>
+          <li>Custom packaging</li>
+          <li>All digital files</li>
+        </ul>
+        <p class="tier-foot">The gift-under-$100 slot.</p>
+      </article>
+
+      <article class="tier">
+        <h3>Family / Team Drop</h3>
+        <p class="price">$249&ndash;499</p>
+        <ul>
+          <li>Up to 6 characters</li>
+          <li>Team poster &amp; card set</li>
+          <li>Shared box, individual plaques</li>
+        </ul>
+        <p class="tier-foot">Youth sports parents will not blink at this.</p>
+      </article>
+
+      <article class="tier">
+        <h3>Event Drop</h3>
+        <p class="price">$1,000+</p>
+        <ul>
+          <li>Weddings, conferences, churches</li>
+          <li>Speaker &amp; staff collectibles</li>
+          <li>Guest-facing scan-to-make station</li>
+        </ul>
+        <p class="tier-foot">One event seeds a hundred consumer orders.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ══════════════ OCCASIONS ══════════════ -->
+  <section class="occasions">
+    <div class="section-head">
+      <h2>We don&rsquo;t sell to demographics. We sell to occasions.</h2>
+    </div>
+    <ul class="occasion-grid">
+      <li><strong>Birthdays</strong><span>&ldquo;Turn Dad into a 1987 action hero.&rdquo;</span></li>
+      <li><strong>Couples</strong><span>&ldquo;What if you and your wife had an album?&rdquo;</span></li>
+      <li><strong>Families</strong><span>Johnson Family &mdash; World Tour 2026</span></li>
+      <li><strong>Kids</strong><span>Their drawing, turned into a real collectible.</span></li>
+      <li><strong>Youth sports</strong><span>Every 10-year-old looks freshly signed.</span></li>
+      <li><strong>Weddings</strong><span>Bride and groom trading cards.</span></li>
+      <li><strong>Churches &amp; conferences</strong><span>Limited event drops.</span></li>
+      <li><strong>Creators</strong><span>A micro-merch line with zero inventory.</span></li>
+    </ul>
+  </section>
+
+  <!-- ══════════════ FLYWHEEL ══════════════ -->
+  <section class="flywheel">
+    <div class="section-head">
+      <h2>The loop</h2>
+      <p>We don&rsquo;t make commercials. We make transformations.</p>
+    </div>
+    <ol class="loop">
+      <li>Customer orders</li>
+      <li>We film the build</li>
+      <li>They film the reveal</li>
+      <li>Someone scans the QR</li>
+      <li>New customer</li>
+    </ol>
+    <p class="loop-tag">Every product ships with the same four words on the back: <strong>MAKE YOURS.</strong></p>
+  </section>
+
+  <!-- ══════════════ WAITLIST ══════════════ -->
+  <section class="waitlist" id="waitlist">
+    <div class="waitlist-inner">
+      <h2>Send me a picture of your dad.</h2>
+      <p>
+        We&rsquo;re making the first ten by hand and filming every one. Tell us who deserves
+        merch and we&rsquo;ll tell you what we&rsquo;d turn them into.
+      </p>
+      <form id="waitlist-form" novalidate>
+        <label class="sr-only" for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@email.com" required>
+        <label class="sr-only" for="who">Who are we making famous?</label>
+        <input type="text" id="who" name="who" placeholder="Who are we making famous?">
+        <button class="btn btn-primary" type="submit">Get on the list</button>
+      </form>
+      <p class="form-status" id="form-status" role="status"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer-mark">MAIN CHARACTER</p>
+  <p class="footer-tag">Everybody deserves merch.</p>
+</footer>
+
+<script src="assets/js/universes.js"></script>
+<script src="assets/js/card.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
